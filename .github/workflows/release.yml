@@ -86,7 +86,7 @@ jobs:
       # bypass "changes must be made through a pull request", and deploy keys
       # are disabled by org policy. Minted right before the push so install
       # scripts, tests and publish hooks never see it.
-      - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1  # v3.2.0
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e  # v3.5.0
         if: steps.check.outputs.publish == 'true'
         id: app
         with:
